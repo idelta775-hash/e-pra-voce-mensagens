@@ -35,7 +35,7 @@
 <section class="quote" aria-label="Mensagem de acolhimento">
   <p>“Você não precisa carregar o mundo inteiro hoje. Um passo de cada vez também é coragem.”</p>
 </section>
-<section class="epv27-home-cta"><div class="eyebrow">NOVO · CARTÕES E MENSAGENS</div><h2>Um carinho para cada história.</h2><p>Crie um cartão personalizado gratuito ou explore nossa coleção de mensagens para compartilhar.</p><p><a href="cartao-personalizado.html?utm_source=direct&utm_medium=portal_home&utm_campaign=epv_pilot_v91">Criar cartão personalizado</a> · <a href="colecao-v27/index.html">Ver a coleção de imagens</a> · <a href="biblioteca-mensagens.html">Explorar mensagens por sentimento</a></p></section><section class="gallery-teaser" aria-labelledby="gallery-title">
+<section class="epv27-home-cta"><div class="eyebrow">NOVO · CARTÕES E MENSAGENS</div><h2>Um carinho para cada história.</h2><p>Crie um cartão personalizado gratuito ou explore nossa coleção de mensagens para compartilhar.</p><p><a data-epv-card-pilot="true" href="cartao-personalizado.html?utm_source=direct&utm_medium=portal_home&utm_campaign=epv_pilot_v91">Criar cartão personalizado</a> · <a href="colecao-v27/index.html">Ver a coleção de imagens</a> · <a href="biblioteca-mensagens.html">Explorar mensagens por sentimento</a></p></section><section class="gallery-teaser" aria-labelledby="gallery-title">
   <div class="gallery-head">
     <div><div class="eyebrow">Inspiração para guardar e compartilhar</div>
       <h2 id="gallery-title">Mensagens que merecem um lugar especial.</h2>
@@ -108,4 +108,7 @@
 <section class="manifesto"><div class="eyebrow">Um espaço de encontros</div><h2>Não é sobre frases perfeitas.<br><em>É sobre sentir algo verdadeiro.</em></h2><p>É Pra Você nasceu para transformar pequenas mensagens em gestos de cuidado. Aqui cabem fé, gratidão, saudade, amizade e a coragem de começar outra vez.</p><p class="hint">Conheça o <a href="https://www.youtube.com/@epravocemensagens" target="_blank" rel="noopener noreferrer">canal oficial É Pra Você no YouTube</a>. As demais redes serão anunciadas somente após confirmação.</p></section>
 </main>
 <footer><div class="footer-brand">É Pra Você<span>✦</span></div><p>Às vezes, tudo o que falta é uma mensagem.</p><small>© 2026 É Pra Você · Projeto criativo original. Antigo Mensagens Fofas. Sem cadastro, publicidade ou rastreamento de visitantes.</small></footer>
+<script>
+(()=>{const a=document.querySelector('[data-epv-card-pilot="true"]');if(!a)return;const q=new URLSearchParams(location.search),allowed=new Set(['youtube','pinterest','facebook','instagram','tiktok','whatsapp','telegram','direct']);const source=q.get('utm_source');if(!source||!allowed.has(source))return;const u=new URL(a.getAttribute('href'),location.href);u.searchParams.set('utm_source',source);for(const k of ['utm_medium','utm_campaign']){const v=(q.get(k)||'').replace(/[^A-Za-z0-9_.-]/g,'').slice(0,k==='utm_medium'?40:80);if(v)u.searchParams.set(k,v);}a.href=u.pathname.split('/').pop()+u.search;})();
+</script>
 </body></html>
